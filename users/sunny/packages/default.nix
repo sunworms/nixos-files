@@ -41,7 +41,7 @@ in {
     sunnySteam.run
     sunnyProtontricks
     (callPackage ./eden.nix {inherit inputs assets;})
-    pcsx2
+    (callPackage ./pcsx2.nix {inherit inputs assets;})
     ppsspp-sdl-wayland
     melonds
     azahar
@@ -64,7 +64,6 @@ in {
     rclone
     gpu-screen-recorder
     kdePackages.okular
-    gpu-screen-recorder-gtk
     typst
     tinymist
     typstyle

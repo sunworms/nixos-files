@@ -1,11 +1,14 @@
 {
   stdenvNoCC,
   makeDesktopItem,
+  lib,
   inputs,
   assets,
 }: let
   pname = "eden";
-  version = inputs._meta.eden.version;
+  rawVersion = inputs.eden.version;
+  baseName = baseNameOf rawVersion;
+  version = lib.removePrefix "Eden-Linux-" baseName;
 
   desktopItem = makeDesktopItem {
     type = "Application";
@@ -14,7 +17,7 @@
     genericName = "Eden";
     comment = "Nintendo Switch 1 Emulator";
     exec = "eden";
-    icon = "${assets}/eden.png";
+    icon = "${assets}/eden.svg";
     terminal = false;
     startupNotify = true;
     categories = [
@@ -30,7 +33,7 @@ in
       desktopItem
       ;
 
-    src = inputs.eden;
+    src = inputs.eden.src;
 
     dontUnpack = true;
     dontBuild = true;
