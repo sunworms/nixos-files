@@ -23,7 +23,7 @@
       "text/rhtml"
     ];
 
-    "helium.desktop" = [
+    "firefox-devediton.desktop" = [
       "text/html"
       "x-scheme-handler/http"
       "x-scheme-handler/https"

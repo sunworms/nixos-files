@@ -127,6 +127,6 @@
   };
 
   web = {
-    browser = "helium";
+    browser = "firefox-devediton";
   };
 }
