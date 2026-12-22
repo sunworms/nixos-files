@@ -1,6 +1,6 @@
 {lib}: let
   apps = {
-    "org.pwmt.zathura.desktop" = [
+    "org.kde.okular.desktop" = [
       "application/pdf"
       "image/vnd.djvu"
     ];

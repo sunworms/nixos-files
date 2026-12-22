@@ -63,8 +63,8 @@ in {
     qbittorrent
     rclone
     gpu-screen-recorder
+    kdePackages.okular
     gpu-screen-recorder-gtk
-    zathura
     typst
     tinymist
     typstyle
