@@ -49,9 +49,9 @@
     alejandra
 
     # pins
-    inputs.tack.packages.${pkgs.stdenv.hostPlatform.system}.default
+    nvfetcher
 
-    inputs.agenix.packages.${pkgs.stdenv.hostPlatform.system}.default
+    (pkgs.callPackage "${inputs.agenix.src}/pkgs/agenix.nix" {})
     fastfetch
     wl-clipboard
   ];

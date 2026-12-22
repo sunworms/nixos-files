@@ -18,7 +18,7 @@
     ];
   };
 
-  sunnyNvim = inputs.sunny-nvim.packages.${pkgs.stdenv.hostPlatform.system}.default;
+  sunnyNvim = import inputs.sunny-nvim.src {inherit pkgs;};
 in {
   imports = [
     ./yazi

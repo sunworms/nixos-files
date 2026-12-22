@@ -69,6 +69,6 @@ in {
     tinymist
     typstyle
     websocat
-    inputs.nix-index-database.packages.${pkgs.stdenv.hostPlatform.system}.comma-with-db
+    (import inputs.nix-index-database.src {inherit pkgs;}).comma-with-db
   ];
 }

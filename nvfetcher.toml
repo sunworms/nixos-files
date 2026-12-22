@@ -1,0 +1,37 @@
+#repos
+[nixpkgs]
+src.cmd = "curl -s -o /dev/null -w '%{url_effective}' -L --range 0-0 https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz | grep -oP 'nixos-\\K[^/]+(?=/nixexprs)'"
+fetch.tarball = "https://releases.nixos.org/nixos/unstable/nixos-$ver/nixexprs.tar.xz"
+
+[preservation]
+src.git = "https://github.com/nix-community/preservation"
+fetch.tarball = "https://github.com/nix-community/preservation/archive/$ver.tar.gz"
+
+[hjem]
+src.git = "https://github.com/feel-co/hjem"
+fetch.tarball = "https://github.com/feel-co/hjem/archive/$ver.tar.gz"
+
+[agenix]
+src.git = "https://github.com/ryantm/agenix"
+fetch.tarball = "https://github.com/ryantm/agenix/archive/$ver.tar.gz"
+
+[nix-index-database]
+src.git = "https://github.com/nix-community/nix-index-database"
+fetch.tarball = "https://github.com/nix-community/nix-index-database/archive/$ver.tar.gz"
+
+[sunny-nvim]
+src.git = "https://git.gay/sunworms/neovim-config"
+fetch.tarball = "https://git.gay/sunworms/neovim-config/archive/$ver.tar.gz"
+
+# binary packages
+[pcsx2]
+src.cmd = '''curl -fsSL "https://github.com/PCSX2/pcsx2/releases?q=prerelease%3Atrue" | grep -oE 'href=\"/PCSX2/pcsx2/releases/tag/[^\"]+\"' | head -n1 | sed -E 's#.*releases/tag/([^"]+).*#\1#''''
+src.prefix = "v"
+fetch.url = "https://github.com/PCSX2/pcsx2/releases/download/v$ver/pcsx2-v$ver-linux-appimage-x64-Qt.AppImage"
+
+[eden]
+src.webpage = "https://nightly.eden-emu.dev/latest/release.json"
+src.regex = 'v\d+\.[0-9a-f]+'
+src.from_pattern = 'v(\d+)\.([a-f0-9]+)'
+src.to_pattern = 'v\1.\2/Eden-Linux-\2'
+fetch.url = "https://nightly.eden-emu.dev/$ver-amd64-clang-pgo.AppImage"
