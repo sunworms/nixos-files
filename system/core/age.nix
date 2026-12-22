@@ -25,5 +25,8 @@
 in {
   age.secrets = rootSecrets // sunnySecrets;
 
-  age.identityPaths = ["/persist/var/lib/agenix/key.txt"];
+  age.identityPaths = [
+    "/persist/var/lib/agenix/key.txt"
+    "/var/lib/agenix/key.txt"
+  ];
 }
