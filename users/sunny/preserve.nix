@@ -18,14 +18,11 @@
 
       ".ssh"
 
-      ".cache/wal"
-      ".cache/awww"
       ".cache/nix"
 
-      ".config/net.imput.helium/Default"
+      ".config/mozilla"
       ".config/rclone"
       ".config/fish"
-      ".config/clipse"
 
       ".config/azahar-emu"
       ".config/eden"
@@ -35,8 +32,9 @@
       ".config/ppsspp"
       ".config/qBittorrent"
 
+      ".local/share/applications"
       ".local/share/Steam"
-      ".local/share/gvfs-metadata"
+      ".local/share/okular"
       ".local/share/eden"
       ".local/share/fish"
       ".local/share/nvfetcher"
@@ -49,11 +47,6 @@
       ".local/state/wireplumber"
       ".local/state/lazygit"
     ];
-    files = [
-      {
-        file = ".config/net.imput.helium/First Run";
-        how = "symlink";
-      }
-    ];
+    files = [];
   };
 }

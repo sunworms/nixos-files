@@ -5,18 +5,11 @@
   ...
 }: {
   imports = [
-    ./btop
     ./foot
     ./fish
-    ./niri
-    ./clipse
-    ./fuzzel
-    ./scripts
-    ./waybar
-    ./pywal
-    ./dunst
-    ./browser
-    ./desktop-files.nix
+    ./noctalia
+    ./umbriel
+    ./browser.nix
   ];
 
   files = {
@@ -35,14 +28,6 @@
   packages = with pkgs; [
     hyfetch
     git
-    xwayland-satellite
-    wl-clip-persist
     lazygit
-    awww
-    playerctl
-    brightnessctl
-    pwvucontrol
-    blueman
-    networkmanagerapplet
   ];
 }

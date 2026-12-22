@@ -12,7 +12,7 @@
         #ini
         ''
           [Appearance]
-          color_scheme_path=/home/sunny/.cache/wal/qtct-colors.conf
+          color_scheme_path=/home/sunny/.config/${qt}ct/colors/noctalia.conf
           custom_palette=true
           icon_theme=Adwaita
           standard_dialogs=xdgdesktopportal
@@ -49,22 +49,16 @@
 in {
   xdg.config.files =
     {
-      "kdeglobals".text =
-        #ini
-        ''
-          [UiSettings]
-          ColorScheme=Pywal
-        '';
       "gtk-3.0/gtk.css".text =
         #css
         ''
-          @import url("/home/sunny/.cache/wal/gtk-colors.css");
+          @import url("/home/sunny/.config/gtk-3.0/noctalia.css");
         '';
       "gtk-4.0/gtk.css".text =
         #css
         ''
           @import url("file://${pkgs.adw-gtk3}/share/themes/adw-gtk3/gtk-4.0/gtk.css");
-          @import url("/home/sunny/.cache/wal/gtk-colors.css");
+          @import url("/home/sunny/.config/gtk-4.0/noctalia.css");
         '';
     }
     // qtctFiles
