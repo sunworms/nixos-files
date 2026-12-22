@@ -8,7 +8,6 @@
     lfs.enable = true;
   };
 
-  programs.seahorse.enable = true;
   services.gnome.gnome-keyring.enable = true;
 
   programs.dconf.enable = true;
