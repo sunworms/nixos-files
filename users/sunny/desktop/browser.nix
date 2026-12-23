@@ -233,9 +233,9 @@
         installation_mode = "normal_installed";
         install_url = "https://gitflic.ru/project/magnolia1234/bpc_uploads/blob/raw?file=bypass_paywalls_clean-latest.xpi";
       };
-      "vencord-devbuild@sunworms.in" = {
+      "equicord-latest@sunworms.in" = {
         installation_mode = "normal_installed";
-        install_url = "https://github.com/sunworms/vencord-devbuild-firefox/releases/latest/download/vencord.xpi";
+        install_url = "https://github.com/sunworms/equicord-latest-firefox/releases/latest/download/equicord.xpi";
       };
     };
   };
