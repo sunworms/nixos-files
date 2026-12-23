@@ -264,7 +264,7 @@ in {
       };
 
       Profile0 = {
-        Name = "sunny";
+        Name = "dev-edition-default";
         IsRelative = 1;
         Path = "sunny";
         Default = 1;
