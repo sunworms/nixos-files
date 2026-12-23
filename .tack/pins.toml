@@ -1,0 +1,41 @@
+[tack]
+type = "flake"
+fetch_mode = "build"
+recomposable = "true"
+
+[all_follow]
+nixpkgs = ["nixpkgs", "nixpkgs-lib"]
+
+[shorturls]
+gh = "github:{path}"
+
+[inputs.nixpkgs]
+url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst"
+
+[inputs.preservation]
+url = "gh:nix-community/preservation"
+
+[inputs.hjem]
+url = "gh:feel-co/hjem"
+
+[inputs.agenix]
+url = "gh:ryantm/agenix"
+
+[inputs.nix-index-database]
+url = "gh:nix-community/nix-index-database"
+
+[inputs.sunny-nvim]
+url = "https://git.gay/sunworms/neovim-config/archive/main.tar.gz"
+
+[inputs.pcsx2]
+type = "fixed"
+unpack = "file"
+url = "https://github.com/PCSX2/pcsx2/releases/download/{tag}/pcsx2-{tag}-linux-appimage-x64-Qt.AppImage"
+tag = "v{version}"
+
+[inputs.eden]
+type = "fixed"
+unpack = "file"
+url = "https://nightly.eden-emu.dev/v{version}.{commit}/Eden-Linux-{commit}-amd64-clang-pgo.AppImage"
+tag = "v{version}.{commit}"
+tags_from = "https://nightly.eden-emu.dev/latest/release.json"

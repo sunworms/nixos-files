@@ -9,7 +9,7 @@
       #fish
       ''
         function __fish_command_not_found_handler --on-event fish_command_not_found
-            bash -c 'source ${(import inputs.nix-index-database.src {inherit pkgs;}).nix-index-with-small-db}/etc/profile.d/command-not-found.sh; command_not_found_handle "$@"' _ $argv
+            bash -c 'source ${inputs.nix-index-database.packages.${pkgs.stdenv.hostPlatform.system}.nix-index-with-small-db}/etc/profile.d/command-not-found.sh; command_not_found_handle "$@"' _ $argv
         end
 
         ${builtins.readFile ./config.fish}
