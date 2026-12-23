@@ -44,6 +44,7 @@
       ".local/share/containers"
       ".local/share/warp"
 
+      ".local/state/noctalia"
       ".local/state/wireplumber"
       ".local/state/lazygit"
     ];
