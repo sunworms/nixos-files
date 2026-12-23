@@ -68,6 +68,7 @@ in {
     tinymist
     typstyle
     websocat
+    (import inputs.nix-index-database.src {inherit pkgs;}).nix-index-with-small-db
     (import inputs.nix-index-database.src {inherit pkgs;}).comma-with-db
   ];
 }
