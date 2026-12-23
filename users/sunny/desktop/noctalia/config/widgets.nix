@@ -1,4 +1,4 @@
-{
+{assets}: {
   widget = {
     audio_visualizer = {
       centered = false;
@@ -24,14 +24,14 @@
       visualization = "gauge";
     };
     launcher = {
-      custom_image = "/home/sunny/.arch.svg";
+      custom_image = "${assets}/NixOS.svg";
       custom_image_colorize = true;
       glyph = "gender-transgender";
     };
     media = {
       album_art_only = false;
       max_length = 150;
-      title_scroll = "never";
+      title_scroll = "none";
     };
     mirror = {
       type = "elijaharch/wl-screen-mirror:mirror";

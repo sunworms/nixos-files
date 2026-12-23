@@ -5,13 +5,13 @@
     source = "wallpaper";
     wallpaper_scheme = "faithful";
     templates = {
-      builtin_ids = [ "foot" "gtk3" "gtk4" "kcolorscheme" "qt" "umbriel" ];
-      community_ids = [ "pywalfox" "yazi" "lazygit" "bat" "lsd" "fzf" ];
+      builtin_ids = ["foot" "gtk3" "gtk4" "kcolorscheme" "qt" "umbriel"];
+      community_ids = ["pywalfox" "yazi" "lazygit" "bat" "lsd" "fzf"];
       user = {
         variables = {
           input_path = "~/.config/noctalia/templates/variables.fish";
           output_path = "~/.config/foot/variables.fish";
-          post_hook = "chmod +x ~/.config/foot/variables.fish && ~/.local/bin/reload-foot";
+          post_hook = "chmod +x ~/.config/foot/variables.fish && ~/.config/foot/reload.fish";
         };
         vim-colors = {
           input_path = "~/.config/noctalia/templates/vim-colors.vim";
