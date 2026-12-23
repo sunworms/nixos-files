@@ -25,12 +25,4 @@
     Defaults lecture="never"
   '';
 
-  # Enable direnv
-  programs.direnv = {
-    enable = true;
-    silent = true;
-    settings = {
-      hide_env_diff = true;
-    };
-  };
 }
