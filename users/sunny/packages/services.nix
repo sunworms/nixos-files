@@ -32,5 +32,19 @@
 
       wantedBy = ["default.target"];
     };
+
+    kanata = {
+      description = "Start Kanata on login";
+      wantedBy = ["default.target"];
+      environment = {
+        PATH = lib.mkForce null;
+      };
+      serviceConfig = {
+        Type = "simple";
+        ExecStart = "/usr/bin/env kanata --cfg %h/.config/kanata/config.kbd --no-wait";
+        Restart = "on-failure";
+        RestartSec = 5;
+      };
+    };
   };
 }
