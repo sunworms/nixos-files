@@ -53,11 +53,11 @@
   },
   "pcsx2": {
     "type": "fixed",
-    "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.261/pcsx2-v2.9.261-linux-appimage-x64-Qt.AppImage",
-    "sha256": "sha256-Kl3ILPqoSzlMiR8eiauIJHIQ4y5JsPECxAfhC1wG+DU=",
+    "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.263/pcsx2-v2.9.263-linux-appimage-x64-Qt.AppImage",
+    "sha256": "sha256-2+vJZUjA7LxP8hewE/8urGKeeRrBw0Aui4hlHzSuShw=",
     "unpack": "file",
-    "tag": "v2.9.261",
-    "version": "2.9.261"
+    "tag": "v2.9.263",
+    "version": "2.9.263"
   },
   "preservation": {
     "type": "github",
