@@ -16,6 +16,7 @@
       "Videos"
       "VMs"
 
+      ".android"
       ".ssh"
 
       ".cache/nix"
